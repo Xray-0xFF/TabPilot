@@ -1,0 +1,8 @@
+# The three videos on the start page.
+# Paste a YouTube link after each "=". Any YouTube link works (youtu.be, watch, shorts).
+# A language without a link shows "Coming soon" and cannot be pressed.
+# On a published website this file sits next to index.html. Edit it there, no rebuild needed.
+
+english =
+french =
+darija =

@@ -1,0 +1,1 @@
+import"./shared-RD2LHNY6.js";if(localStorage.getItem("tabpilot-auth")){for(let e of document.querySelectorAll("[data-signed-out]"))e.hidden=!0;for(let e of document.querySelectorAll("[data-signed-in]"))e.hidden=!1}
