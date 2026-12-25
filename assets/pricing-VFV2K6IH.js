@@ -1,0 +1,1 @@
+import"./shared-7QJTK7WE.js";for(let o of document.querySelectorAll('input[name="interval"]'))o.addEventListener("change",()=>{for(let e of document.querySelectorAll("[data-for]"))e.hidden=e.dataset.for!==o.value;for(let e of document.querySelectorAll(".get-pro"))e.href=`/upgrade?interval=${o.value}`});

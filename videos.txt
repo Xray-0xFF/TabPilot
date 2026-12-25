@@ -3,6 +3,6 @@
 # A language without a link shows "Coming soon" and cannot be pressed.
 # On a published website this file sits next to index.html. Edit it there, no rebuild needed.
 
-english =
+english = https://www.youtube.com/watch?v=QLBMStbE0D0
 french =
 darija =
